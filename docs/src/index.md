@@ -46,3 +46,19 @@ original likelihoods, not of the augmented ones.
 - [MultinomialPolya](@ref page-multinomial-polya): `x ~ Multinomial(N, p(ψ))` by logistic
   stick-breaking, with its algorithm [`MultinomialPolyaApproximation`](@ref) and the helpers
   [`logistic_stick_breaking`](@ref) and [`compose_Nks`](@ref).
+
+## Credits
+
+`BinomialPolya`, `MultinomialPolya` and their rules are İsmail Şenöz's
+([@ismailsenoz](https://github.com/ismailsenoz)), first implemented in ReactiveMP in
+[ReactiveMP.jl#438](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/438) and
+[ReactiveMP.jl#445](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/445). They rest on the
+Pólya-Gamma augmentation of [1], and `MultinomialPolya` on its logistic stick-breaking form [2].
+
+1. N. G. Polson, J. G. Scott and J. Windle, "Bayesian inference for logistic models using
+   Pólya–Gamma latent variables," Journal of the American Statistical Association
+   108(504):1339–1349, 2013.
+   [doi:10.1080/01621459.2013.829001](https://doi.org/10.1080/01621459.2013.829001)
+2. S. W. Linderman, M. J. Johnson and R. P. Adams, "Dependent multinomial models made easy:
+   stick-breaking with the Pólya-gamma augmentation," Advances in Neural Information Processing
+   Systems 28, 2015, pp. 3456–3464. [arXiv:1506.05843](https://arxiv.org/abs/1506.05843)
